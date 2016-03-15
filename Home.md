@@ -1,1 +1,1 @@
-Welcome to the Doom wiki!
+Welcome to DOOM
