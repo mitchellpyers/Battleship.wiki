@@ -1,2 +1,2 @@
 When the boots, the main menu is displayed. From here, players can press start, highscores, how to play and quit. In the game screen, players can quit back to the main menu, or access the highscores once the game is complete.
-The how to play screen will display some text explaining the basics of the game. 
+The how to play screen will display some text explaining the basics of the game (this screen can also be accessed in-game at anytime).
