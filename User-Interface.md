@@ -1,1 +1,3 @@
-User Interface
+**## User Interface**
+
+The main menu will consist of a number of choices, accessible by using the up and down arrow keys on the keyboard, pressing enter to choose an option. The interactive elements will include "Start Game", "High Scores", "How to play" and "Quit". The game screen will show two grids, one above the other. The bottom grid will be the players grid, allowing them to set up their own ship placement. The top screen will be where the player will take shots at the opponents ships.
