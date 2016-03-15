@@ -2,4 +2,4 @@ Welcome to DOOM
 
 ***
 
-This is a GitHub Wiki Page
+This is a project called DOOM, created by Mitchell Pyers and Alexander Andreou
