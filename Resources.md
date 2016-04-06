@@ -63,6 +63,7 @@
 * winner.wav - Winner sound effect (possibly not used at the moment)
 
 # Source Code
+## src
 * DeploymentController.vb - Controls the players actions during the deployment phase
 * DiscoveryController.vb - Handles the battle phase
 * EndingGameController.vb - Responsible for managing the interactions at the end of a game
@@ -73,3 +74,5 @@
 * HighScoreController.vb - Controls displaying and collecting high score data, and saving the data to a file
 * MenuController.vb - Handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and settings menu.
 * UtilityFunctions.vb - Includes a number of utility methods for drawing and interacting with the mouse
+
+## src > Model
