@@ -1,17 +1,17 @@
 # Resources
 ## Animations
-* splash.txt - contains the splash and explosion animations
-* startup.txt - contains the SwinGame splash screen animation
+* splash.txt - Contains the splash and explosion animations
+* startup.txt - Contains the SwinGame splash screen animation
 
 ## Bundles
 * FileDialog.txt - ?
-* splash.txt - loads all of the resources used by the splash screen
+* splash.txt - Loads all of the resources used by the splash screen
 
 ## Fonts
-* arial.ttf - arial text font
-* cour.ttf - cour text font
-* ffaccess.ttf - ff access text font
-* maven_pro_regular.ttf - maven pro regular text font
+* arial.ttf - Arial text font
+* cour.ttf - Cour text font
+* ffaccess.ttf - FF access text font
+* maven_pro_regular.ttf - Maven pro regular text font
 
 ## Images
 * deploy.jpg - The deployment screen for Battleships
@@ -52,14 +52,24 @@
 * FileDialog.txt - ?
 
 ## Sounds
-* error.wav - error sound effect
-* hit.wav - ship hit sound effect
-* horrordrone.mp3 - horror drone sound effect (probably not needed)
-* lose.wav - you lose sound effect (possibly not used at the moment)
-* sink.wav - ship sinking sound effect
-* SwinGameStart.ogg - does not appear to work
+* error.wav - Error sound effect
+* hit.wav - Ship hit sound effect
+* horrordrone.mp3 - Horror drone sound effect (probably not needed)
+* lose.wav - You lose sound effect (possibly not used at the moment)
+* sink.wav - Ship sinking sound effect
+* SwinGameStart.ogg - Does not appear to work
 * SwinGameStart.wav - SwinGame start sound effect
-* watershot.wav - shot missed sound effect
-* winner.wav - winner sound effect (possibly not used at the moment)
+* watershot.wav - Shot missed sound effect
+* winner.wav - Winner sound effect (possibly not used at the moment)
 
 # Source Code
+* DeploymentController.vb - Controls the players actions during the deployment phase
+* DiscoveryController.vb - Handles the battle phase
+* EndingGameController.vb - Responsible for managing the interactions at the end of a game
+* GameController.vb - Responsible for controlling the game, managing user input, and displaying the current state of the game
+* GameLogic.vb - Opens the game window, loads resources, runs the game loop, and then frees resources to end the program
+* GameResources.vb - Responsible for loading all resources used by the game, running the SwinGame intro, and freeing all resources
+* GameState.vb - The GameStates represent the state of Battleships game play. Used to control the actions and view displayed to the player
+* HighScoreController.vb - Controls displaying and collecting high score data, and saving the data to a file
+* MenuController.vb - Handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and settings menu.
+* UtilityFunctions.vb - Includes a number of utility methods for drawing and interacting with the mouse
