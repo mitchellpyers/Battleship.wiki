@@ -1,7 +1,15 @@
 # Resources
 ## Animations
+* splash.txt - contains the splash and explosion animations
+* startup.txt - contains the SwinGame splash screen animation
 ## Bundles
+* FileDialog.txt - ?
+* splash.txt - loads all of the resources used by the splash screen
 ## Fonts
+* arial.ttf - arial text font
+* cour.ttf - cour text font
+* ffaccess.ttf - ff access text font
+* maven_pro_regular.ttf - maven pro regular text font
 ## Images
 * deploy.jpg - The deployment screen for Battleships
 * deploy_button_hl.png - Highlights the selected Battleship
@@ -38,5 +46,15 @@
 * SwinGameAni.png - Swingame animation
 
 ## Panels
+* FileDialog.txt - ?
 ## Sounds
+* error.wav - error sound effect
+* hit.wav - ship hit sound effect
+* horrordrone.mp3 - horror drone sound effect (probably not needed)
+* lose.wav - you lose sound effect (possibly not used at the moment)
+* sink.wav - ship sinking sound effect
+* SwinGameStart.ogg - does not appear to work
+* SwinGameStart.wav - SwinGame start sound effect
+* watershot.wav - shot missed sound effect
+* winner.wav - winner sound effect (possibly not used at the moment)
 # Source Code
