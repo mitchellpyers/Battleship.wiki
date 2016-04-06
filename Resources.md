@@ -76,3 +76,19 @@
 * UtilityFunctions.vb - Includes a number of utility methods for drawing and interacting with the mouse
 
 ## src > Model
+* AIHardPlayer.vb - Contains the code for the 'Hard' AI player difficulty
+* AIMediumPlayer.vb - Contains the code for the 'Medium' AI player difficulty
+* AIOption.vb - Contains an enum describing the different AI difficulty levels
+* AIPlayer.vb - Contains the code for the 'Easy' AI player difficulty
+* AttackResult.vb - Gives the result after a shot has been made
+* BattleShipsGame.vb - Controls a large part of the game. Adds both players to the game and makes sure that all ships are deployed before starting the game. Allows players to shoot and swap turns between player. Also checks if players are destroyed.
+* Direction.vb - Contains an enum describing the directions the ship can be oriented
+* ISeaGrid.vb - Defines the read only interface of a Grid. Allows each player to see and attack their opponents grid
+* Player.vb - Contains the code for the player
+* ResultOfAttack.vb - Contains an enum describing the results from each attack
+* SeaGrid.vb - Controls the code for the Grid on which the ships are deployed
+* SeaGridAdapter.vb - Allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+* Ship.vb - Contains all the code for the details about the ships
+* ShipName.vb - Contains an enum describing the different ship names
+* Tile.vb - Contains the code for the individual grid tiles
+* TileView.vb - Contains an enum describing the values that are visible for a given tile
