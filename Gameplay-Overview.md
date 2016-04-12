@@ -1,1 +1,3 @@
 Battleship is a turn based strategy board game designed for all ages. Players will take turns planning attacks in an attempt to sink your enemies ships.
+
+To begin a game of Battleship players will position their ships in predefined spots. Once players are committed to their Battleship positions the game will begin. To win a game of Battleship a player must guess their oppositions Battleship locations and 'sink' their army of ships.
